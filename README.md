@@ -2,13 +2,19 @@
 
 > **Read-only archive of released versions of huseyinfiliz/discussion-ban.** Not for installation: use [Packagist](https://packagist.org/packages/huseyinfiliz/discussion-ban) or the [upstream repository](https://github.com/huseyinfiliz/discussion-ban).
 
-**0** versions archived · Latest: [`2.1.1`](https://github.com/flarchive/huseyinfiliz-discussion-ban/tree/archive/v2.1.1) · License: `MIT` · Flarum: `^2.1.1`
+**7** versions archived · Latest: [`2.1.1`](https://github.com/flarchive/huseyinfiliz-discussion-ban/tree/archive/v2.1.1) · License: `MIT` · Flarum: `^2.1.1`
 
 ## Archived Versions
 
 | Version | Released | Flarum | Source |
 |---|---|---|---|
-| — | — | — | — |
+| `1.0.0` | 2026-09-08 | `^2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-discussion-ban/tree/archive/v1.0.0) |
+| `1.1.0` | 2026-09-08 | `^2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-discussion-ban/tree/archive/v1.1.0) |
+| `1.1.1` | 2026-09-10 | `^2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-discussion-ban/tree/archive/v1.1.1) |
+| `1.1.2` | 2026-09-10 | `^2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-discussion-ban/tree/archive/v1.1.2) |
+| `1.1.3` | 2026-11-18 | `^2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-discussion-ban/tree/archive/v1.1.3) |
+| `v1.0.1` | 2026-09-08 | `^2.0` | [Browse](https://github.com/flarchive/huseyinfiliz-discussion-ban/tree/archive/v1.0.1) |
+| `2.1.1` | 2026-12-29 | `^2.1.1` | [Browse](https://github.com/flarchive/huseyinfiliz-discussion-ban/tree/archive/v2.1.1) |
 
 Catalog entry: [packages/huseyinfiliz-discussion-ban.json](https://github.com/flarchive/archive-index/blob/main/packages/huseyinfiliz-discussion-ban.json)
 
