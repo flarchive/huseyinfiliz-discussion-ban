@@ -1,0 +1,16 @@
+{
+  // Use Flarum's tsconfig as a starting point
+  "extends": "flarum-tsconfig",
+  "include": ["src/**/*", "../vendor/*/*/js/dist-typings/@types/**/*", "@types/**/*"],
+  "compilerOptions": {
+    // Only load the type packages the code imports, not every one in
+    // node_modules, such as the @types/node webpack brings along.
+    "types": [],
+    "declarationDir": "./dist-typings",
+    "baseUrl": ".",
+    "skipLibCheck": true,
+    "paths": {
+      "flarum/*": ["../vendor/flarum/core/js/dist-typings/*"]
+    }
+  }
+}
